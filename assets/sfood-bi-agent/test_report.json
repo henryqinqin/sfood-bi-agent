@@ -1,0 +1,178 @@
+{
+  "summary": {
+    "total": 27,
+    "passed": 27,
+    "failed": 0,
+    "score": 100.0
+  },
+  "sections": [
+    {
+      "name": "Structure Tests",
+      "marker": "structure",
+      "total": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_agent_directory_exists",
+          "outcome": "passed",
+          "duration": 0.0003
+        },
+        {
+          "name": "test_app_directory_exists",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_requirements_txt_exists",
+          "outcome": "passed",
+          "duration": 0.0002
+        }
+      ]
+    },
+    {
+      "name": "Server Tests",
+      "marker": "server",
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0,
+      "score": 0.0,
+      "tests": []
+    },
+    {
+      "name": "Agent Tests",
+      "marker": "agent_tests",
+      "total": 24,
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100.0,
+      "tests": [
+        {
+          "name": "test_parse_role_with_prefix",
+          "outcome": "passed",
+          "duration": 4.3453
+        },
+        {
+          "name": "test_parse_role_without_prefix",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_parse_role_coo",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_parse_role_cpo",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_metric_calculator_zero_revenue",
+          "outcome": "passed",
+          "duration": 0.0031
+        },
+        {
+          "name": "test_metric_calculator_zero_employees",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_metric_calculator_zero_inbound",
+          "outcome": "passed",
+          "duration": 0.0007
+        },
+        {
+          "name": "test_filter_by_store_id",
+          "outcome": "passed",
+          "duration": 0.0127
+        },
+        {
+          "name": "test_group_by_region_sum",
+          "outcome": "passed",
+          "duration": 0.0201
+        },
+        {
+          "name": "test_invalid_filename_raises",
+          "outcome": "passed",
+          "duration": 0.0015
+        },
+        {
+          "name": "test_keyword_match_returns_passage",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "test_folder_filter_restricts_to_emails",
+          "outcome": "passed",
+          "duration": 0.0021
+        },
+        {
+          "name": "test_no_match_returns_empty",
+          "outcome": "passed",
+          "duration": 0.0015
+        },
+        {
+          "name": "test_cfo_question_returns_structured_response",
+          "outcome": "passed",
+          "duration": 0.1
+        },
+        {
+          "name": "test_gross_margin_pct",
+          "outcome": "passed",
+          "duration": 0.0011
+        },
+        {
+          "name": "test_turnover_rate",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_waste_rate",
+          "outcome": "passed",
+          "duration": 0.0008
+        },
+        {
+          "name": "test_invalid_operation_raises",
+          "outcome": "passed",
+          "duration": 0.0009
+        },
+        {
+          "name": "test_cfo_prompt_default",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_coo_prompt",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_cpo_prompt",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_case_insensitive",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_unknown_role_defaults_to_cfo",
+          "outcome": "passed",
+          "duration": 0.0002
+        },
+        {
+          "name": "test_none_role_defaults_to_cfo",
+          "outcome": "passed",
+          "duration": 0.0002
+        }
+      ],
+      "coverage": 88.8
+    }
+  ]
+}

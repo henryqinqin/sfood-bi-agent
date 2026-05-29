@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: sfood-bi-agent-cd578
+  version: 1.0.0
+  description: "S.Food Group Restaurant Chain BI AI Agent — three-domain executive decision support (CFO, COO, CPO) for diagnosing a 12% profit decline using structured CSV data and unstructured documents."
+
+assets:
+  - ref: ./assets/sfood-bi-agent/asset.yaml
